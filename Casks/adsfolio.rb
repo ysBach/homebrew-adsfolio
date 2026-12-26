@@ -1,9 +1,9 @@
 cask "adsfolio" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.12.0"
-  sha256 arm: "2523315a1710d599f952f30a899ab49d192dc7af99774dd77ccd514e3e46278a",
-         intel: "549dc041e6213d3831737ba25dccfbf4cda0b8effbae68ffcf79ce767d8f257c"
+  version "0.12.1"
+  sha256 arm: "5a22f4f913a0c7f33f74123a268ab93dc5121a4b5e4a303bf4ad18f06c822d48",
+         intel: "a8f786c9445349907bc363a89046dcc6a60654a0a859962b5e86959f19544181"
 
   url "https://github.com/ysBach/adsfolio/releases/download/v#{version}/adsfolio-macos-#{arch}.zip"
   name "ADSfolio"
